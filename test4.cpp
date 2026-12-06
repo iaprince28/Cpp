@@ -31,7 +31,7 @@ int main(){
     
     // Reference Variables
 
-    Prince ---> Imteaz ---> Alam ---> Dangerous Coder
+    Prince ---> Imteaz ---> Alam ---> C++ learner
     float x = 455;
     float & y = x;
     cout << x << endl;
