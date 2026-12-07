@@ -31,7 +31,6 @@ int main (){
     // // Comaparison Operators
 
     // cout << "Following are the comparison operators in C++"<<endl;
-
     // cout << "The value of a == b is "<<(a == b)<<endl;
     // cout << "The value of a != b is "<<(a != b)<<endl;
     // cout << "The value of a >= b is "<<(a >= b)<<endl;
