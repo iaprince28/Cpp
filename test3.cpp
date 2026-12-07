@@ -24,8 +24,8 @@ int main (){
 
     // Assignment Operators --> Used to assign values to varriables
 
-    // int a = 3, b = 9;
-    // char d = 'd';
+    int a = 3, b = 9;
+    char d = 'd';
 
     // Comaparison Operators
 
