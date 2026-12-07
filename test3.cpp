@@ -9,6 +9,7 @@ int main (){
     int a = 4, b = 5;
     cout<< "Operators in C++" <<endl;
     cout<< "Following are the types of operators in C++" <<endl;
+    
     // Arithmetic Operators
 
     cout << "The value of a + b is "<< a+b<<endl;
