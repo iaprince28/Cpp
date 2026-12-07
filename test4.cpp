@@ -1,58 +1,57 @@
-// #include<iostream>
-// using namespace std;
+#include<iostream>
+using namespace std;
 
-// int c = 45;
+int c = 45;
 
-// int main(){
+int main(){
 
-//     // Built in Data Types
+    // Built in Data Types
 
-//     // int a, b, c;
-//     // cout << "Enter the value of a: "<<endl;
-//     // cin >> a;
+    int a, b, c;
+    cout << "Enter the value of a: "<<endl;
+    cin >> a;
     
-//     // cout << "Enter the value of b: "<<endl;
-//     // cin >> b;
-//     // c = a + b;
-//     // cout << "The sum is "<<c<<endl;
-//     // cout << "The global c is "<<::c;
+    cout << "Enter the value of b: "<<endl;
+    cin >> b;
+    c = a + b;
+    cout << "The sum is "<<c<<endl;
+    cout << "The global c is "<<::c;
 
-//     // // Float, Double and Long double literals
+    // // Float, Double and Long double literals
 
-//     // float d = 34.4;
-//     // long double e = 34.4;
-//     // cout << "The size of 34.4 is "<<sizeof(34.4)<<endl;
-//     // cout << "The size of 34.4 is "<<sizeof(34.4f)<<endl;
-//     // cout << "The size of 34.4 is "<<sizeof(34.4F)<<endl;
-//     // cout << "The size of 34.4 is "<<sizeof(34.4l)<<endl;
-//     // cout << "The size of 34.4 is "<<sizeof(34.4L)<<endl;
+    float d = 34.4;
+    long double e = 34.4;
+    cout << "The size of 34.4 is "<<sizeof(34.4)<<endl;
+    cout << "The size of 34.4 is "<<sizeof(34.4f)<<endl;
+    cout << "The size of 34.4 is "<<sizeof(34.4F)<<endl;
+    cout << "The size of 34.4 is "<<sizeof(34.4l)<<endl;
+    cout << "The size of 34.4 is "<<sizeof(34.4L)<<endl;
 
-//     // cout << "The value of d is "<<d<<endl<<"The value of e is "<<e;
+    cout << "The value of d is "<<d<<endl<<"The value of e is "<<e;
     
-//     // // Reference Variables
+    // // Reference Variables
 
-//     // Prince ---> Imteaz ---> Alam ---> C++ learner
-//     // float x = 455;
-//     // float & y = x;
-//     // cout << x << endl; 
-//     // cout << y <<endl;
+    Prince ---> Imteaz ---> Alam ---> C++ learner
+    float x = 455;
+    float & y = x;
+    cout << x << endl; 
+    cout << y <<endl;
     
-//     // // Typecasting
+    // // Typecasting
 
-//     // int a = 45;
-//     // float b = 45.46;
-//     // cout << "The value of a is: "<<(float)a<<endl;
-//     // cout << "The value of a is: "<<float(a)<<endl;
+    int a = 45;
+    float b = 45.46;
+    cout << "The value of a is: "<<(float)a<<endl;
+    cout << "The value of a is: "<<float(a)<<endl;
 
-
-//     // cout << "The value of b is: "<<(int)b<<endl;
-//     // cout << "The value of b is: "<<int(b)<<endl;
+    cout << "The value of b is: "<<(int)b<<endl;
+    cout << "The value of b is: "<<int(b)<<endl;
     
-//     // int c = int(b);
-//     // cout << "The expression is "<<a + b <<endl;
-//     // cout << "The expression is "<<a + int(b) <<endl;
-//     // cout << "The expression is "<<a + (int)b <<endl;
+    int c = int(b);
+    cout << "The expression is "<<a + b <<endl;
+    cout << "The expression is "<<a + int(b) <<endl;
+    cout << "The expression is "<<a + (int)b <<endl;
 
-//     // return 0;  
+    return 0;  
 
-// }
+}
