@@ -12,39 +12,39 @@ int main (){
     
     // Arithmetic Operators
 
-    cout << "The value of a + b is "<< a+b<<endl;
-    cout << "The value of a - b is "<< a-b<<endl;
-    cout << "The value of a * b is "<< a*b<<endl;
-    cout << "The value of a / b is "<< a/b<<endl;
-    cout << "The value of a % b is "<< a%b<<endl;
-    cout << "The value of a ++ is "<< a++<<endl;
-    cout << "The value of a -- is "<< a--<<endl;
-    cout << "The value of ++a is "<< ++a<<endl;
-    cout << "The value of --a is "<< --a<<endl;
-    cout << endl;
+    // cout << "The value of a + b is "<< a+b<<endl;
+    // cout << "The value of a - b is "<< a-b<<endl;
+    // cout << "The value of a * b is "<< a*b<<endl;
+    // cout << "The value of a / b is "<< a/b<<endl;
+    // cout << "The value of a % b is "<< a%b<<endl;
+    // cout << "The value of a ++ is "<< a++<<endl;
+    // cout << "The value of a -- is "<< a--<<endl;
+    // cout << "The value of ++a is "<< ++a<<endl;
+    // cout << "The value of --a is "<< --a<<endl;
+    // cout << endl;
 
-    // Assignment Operators --> Used to assign values to varriables
+    // // Assignment Operators --> Used to assign values to varriables
 
-    int a = 3, b = 9;
-    char d = 'd';
+    // int a = 3, b = 9;
+    // char d = 'd';
 
-    // Comaparison Operators
+    // // Comaparison Operators
 
-    cout << "Following are the comparison operators in C++"<<endl;
+    // cout << "Following are the comparison operators in C++"<<endl;
 
-    cout << "The value of a == b is "<<(a == b)<<endl;
-    cout << "The value of a != b is "<<(a != b)<<endl;
-    cout << "The value of a >= b is "<<(a >= b)<<endl;
-    cout << "The value of a <= b is "<<(a <= b)<<endl;
-    cout << "The value of a > b is "<<(a > b)<<endl;
-    cout << "The value of a < b is "<<(a < b)<<endl;
+    // cout << "The value of a == b is "<<(a == b)<<endl;
+    // cout << "The value of a != b is "<<(a != b)<<endl;
+    // cout << "The value of a >= b is "<<(a >= b)<<endl;
+    // cout << "The value of a <= b is "<<(a <= b)<<endl;
+    // cout << "The value of a > b is "<<(a > b)<<endl;
+    // cout << "The value of a < b is "<<(a < b)<<endl;
 
-    // Logical Operators
+    // // Logical Operators
 
-    cout << "Following are the logical operators in C++"<<endl;
-    cout << "The value of this logical and operator ((a == b) && ((a < b)) is: " <<((a == b) && (a < b))<<endl;
-    cout << "The value of this logical and operator ((a == b) || ((a < b)) is: " <<((a == b) || (a < b))<<endl;
-    cout << "The value of this logical and operator (!(a == b) || (!(a < b)) is: " <<((a == b) || (a < b))<<endl;
+    // cout << "Following are the logical operators in C++"<<endl;
+    // cout << "The value of this logical and operator ((a == b) && ((a < b)) is: " <<((a == b) && (a < b))<<endl;
+    // cout << "The value of this logical and operator ((a == b) || ((a < b)) is: " <<((a == b) || (a < b))<<endl;
+    // cout << "The value of this logical and operator (!(a == b) || (!(a < b)) is: " <<((a == b) || (a < b))<<endl;
 
-    return 0;
+    // return 0;
 }
