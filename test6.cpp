@@ -8,22 +8,22 @@ int main(){
 
     // Selection control structure: If else-if else ladder
 
-    // if ((age < 18) && (age > 0)){
-    //     cout << "You can't come to my party"<<endl;
+    if ((age < 18) && (age > 0)){
+        cout << "You can't come to my party"<<endl;
 
-    // }
-    // else if(age == 18){
-    //     cout << "You are a kid and you will get a kid pass to the party"<<endl;
+    }
+    else if(age == 18){
+        cout << "You are a kid and you will get a kid pass to the party"<<endl;
 
-    // }
-    // else if(age < 1){
-    //     cout << "You are not yet born"<<endl;
+    }
+    else if(age < 1){
+        cout << "You are not yet born"<<endl;
 
-    // }
-    // else{
-    //     cout << "You can come to the party"<<endl;
+    }
+    else{
+        cout << "You can come to the party"<<endl;
 
-    // }
+    }
 
     // Seleciton control structure: Switch case statements
 
